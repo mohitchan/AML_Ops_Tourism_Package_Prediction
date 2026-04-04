@@ -27,7 +27,7 @@ def main() -> None:
     if not hf_token:
         raise ValueError("HF_TOKEN is missing. Configure repository secret or .env.")
 
-    mlflow.set_tracking_uri("http://localhost:5000")
+    mlflow.set_tracking_uri("file:./mlruns")
 
     mlflow.set_experiment("Visit_With_Us_Experiment")
     print(f"MLflow tracking URI: {mlflow.get_tracking_uri()}")
