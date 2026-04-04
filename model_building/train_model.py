@@ -82,7 +82,7 @@ def main() -> None:
     with mlflow.start_run():
         model = RandomForestClassifier(random_state=9, class_weight="balanced")
         grid = GridSearchCV(
-            model, param_grid=param_grid, cv=3, scoring="accuracy", n_jobs=-1
+            model, param_grid=param_grid, cv=3, n_jobs=-1
         )
         grid.fit(x_train, y_train)
 
@@ -99,7 +99,7 @@ def main() -> None:
         mlflow.log_params(grid.best_params_)
         mlflow.log_metric("accuracy", metrics["accuracy"])
         mlflow.log_metric("f1", metrics["f1"])
-        mlflow.sklearn.log_model(best_model, "model")
+        mlflow.sklearn.log_model(best_model, name= "model")
         print(f"Best params: {grid.best_params_}")
         print(f"Accuracy: {metrics['accuracy']:.4f} | F1: {metrics['f1']:.4f}")
 
