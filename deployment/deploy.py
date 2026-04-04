@@ -19,6 +19,7 @@ def main() -> None:
     deploy_dir = Path("deployment")
     readme_path = deploy_dir / "README.md"
 
+    # Create minimal Space metadata if README does not exist.
     if not readme_path.exists():
         readme_path.write_text(
             "---\n"
@@ -40,6 +41,7 @@ def main() -> None:
         print(f"Processing {file_path} for deployment...")
         if not file_path.exists():
             raise FileNotFoundError(f"Missing file for deployment: {file_path}")
+        # Upload the latest deployment artifacts to the HF Space repository.
         api.upload_file(
             path_or_fileobj=str(file_path),
             path_in_repo=file_name,

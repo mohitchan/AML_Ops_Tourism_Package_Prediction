@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/git/AIML/ML Ops/Project/AML_Ops_Tourism_Package_Prediction/mlruns/320901061220586710/832f9efccb0b412688eec0730690dc00/artifacts
+end_time: 1775339099669
+entry_point_name: ''
+experiment_id: '320901061220586710'
+lifecycle_stage: active
+run_id: 832f9efccb0b412688eec0730690dc00
+run_name: dapper-fawn-592
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775339089846
+status: 3
+tags: []
+user_id: Mohit

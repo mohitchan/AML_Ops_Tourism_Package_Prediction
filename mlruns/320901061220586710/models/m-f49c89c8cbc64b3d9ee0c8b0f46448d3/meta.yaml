@@ -1,0 +1,10 @@
+artifact_location: file:///c:/git/AIML/ML Ops/Project/AML_Ops_Tourism_Package_Prediction/mlruns/320901061220586710/models/m-f49c89c8cbc64b3d9ee0c8b0f46448d3/artifacts
+creation_timestamp: 1775339097228
+experiment_id: '320901061220586710'
+last_updated_timestamp: 1775339099666
+model_id: m-f49c89c8cbc64b3d9ee0c8b0f46448d3
+model_type: null
+name: model
+source_run_id: 832f9efccb0b412688eec0730690dc00
+status: 2
+status_message: null

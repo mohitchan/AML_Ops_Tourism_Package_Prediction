@@ -28,8 +28,8 @@ def main() -> None:
     )
     df = pd.read_csv(raw_path)
 
+    # Basic data quality checks before splitting.
     print(f"Initial shape: {df.shape}")
-
     print(f"Duplicate rows: {df.duplicated().sum()}")
     df = df.drop_duplicates()
 
@@ -43,6 +43,7 @@ def main() -> None:
         df = df.drop(columns=drop_cols)
         print(f"Dropped columns: {drop_cols}")
 
+    # Stratified split preserves class ratio in train and test sets.
     train_df, test_df = train_test_split(
         df,
         test_size=0.2,

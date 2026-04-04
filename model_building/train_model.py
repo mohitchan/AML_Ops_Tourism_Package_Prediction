@@ -27,8 +27,8 @@ def main() -> None:
     if not hf_token:
         raise ValueError("HF_TOKEN is missing. Configure repository secret or .env.")
 
+    # Keep MLflow local so runs are stored with this project.
     mlflow.set_tracking_uri("file:./mlruns")
-
     mlflow.set_experiment("Visit_With_Us_Experiment")
     print(f"MLflow tracking URI: {mlflow.get_tracking_uri()}")
 
@@ -46,6 +46,7 @@ def main() -> None:
     train_df = pd.read_csv(train_path)
     test_df = pd.read_csv(test_path)
 
+    # Use the exact same feature set expected by the deployment app.
     selected_features = [
         "Age",
         "MonthlyIncome",
@@ -81,6 +82,7 @@ def main() -> None:
 
     with mlflow.start_run():
         model = RandomForestClassifier(random_state=9, class_weight="balanced")
+        # Grid search picks the best hyperparameters before final evaluation.
         grid = GridSearchCV(
             model, param_grid=param_grid, cv=3, n_jobs=-1
         )

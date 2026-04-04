@@ -29,6 +29,7 @@ st.info(
 
 @st.cache_resource
 def load_model():
+    # Model is pulled from Hugging Face Hub so app and training stay aligned.
     model_path = hf_hub_download(
         repo_id=MODEL_REPO_ID,
         filename="model.joblib",
@@ -76,6 +77,7 @@ if st.button("Predict Purchase", type="primary"):
         st.error("Model is not loaded. Cannot make predictions.")
         st.stop()
 
+    # Validate required inputs before sending data to the model.
     errors = []
     if age is None:
         errors.append("Age is required.")
