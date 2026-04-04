@@ -37,6 +37,7 @@ def main() -> None:
 
     for file_name in files_to_upload:
         file_path = deploy_dir / file_name
+        print(f"Processing {file_path} for deployment...")
         if not file_path.exists():
             raise FileNotFoundError(f"Missing file for deployment: {file_path}")
         api.upload_file(
