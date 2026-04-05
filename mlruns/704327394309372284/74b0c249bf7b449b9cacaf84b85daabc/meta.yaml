@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/git/AIML/ML Ops/Project/AML_Ops_Tourism_Package_Prediction/mlruns/704327394309372284/74b0c249bf7b449b9cacaf84b85daabc/artifacts
+end_time: 1775376925769
+entry_point_name: ''
+experiment_id: '704327394309372284'
+lifecycle_stage: active
+run_id: 74b0c249bf7b449b9cacaf84b85daabc
+run_name: capricious-gnu-378
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775376918006
+status: 3
+tags: []
+user_id: Mohit

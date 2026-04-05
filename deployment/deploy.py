@@ -23,7 +23,7 @@ def main() -> None:
     if not readme_path.exists():
         readme_path.write_text(
             "---\n"
-            "title: Visit With Us MLOps\n"
+            "title: AML Ops Tourism Package Prediction\n"
             "emoji: airplane\n"
             "colorFrom: green\n"
             "colorTo: blue\n"
