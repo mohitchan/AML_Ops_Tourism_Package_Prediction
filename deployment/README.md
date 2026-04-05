@@ -1,6 +1,6 @@
 ---
-title: Visit With Us MLOps
-emoji: "✈️"
+title: AML Ops Tourism Package Prediction
+emoji: airplane
 colorFrom: green
 colorTo: blue
 sdk: docker
