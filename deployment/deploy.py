@@ -24,7 +24,7 @@ def main() -> None:
         readme_path.write_text(
             "---\n"
             "title: AML Ops Tourism Package Prediction\n"
-            "emoji: airplane\n"
+            "emoji: ✈️\n"
             "colorFrom: green\n"
             "colorTo: blue\n"
             "sdk: docker\n"

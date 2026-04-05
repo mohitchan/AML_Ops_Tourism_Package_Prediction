@@ -1,6 +1,6 @@
 ---
 title: AML Ops Tourism Package Prediction
-emoji: airplane
+emoji: ✈️
 colorFrom: green
 colorTo: blue
 sdk: docker
